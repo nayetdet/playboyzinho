@@ -19,11 +19,15 @@ Playboyzinho is a handheld retro gaming console powered by ESP32 and Retro-Go.
 
 The [schematic source](kicad/playboyzinho.kicad_sch) is available in `kicad/`.
 
+[Schematic in ECAD Forge](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fnayetdet%2Fplayboyzinho%2Fblob%2Fmain%2Fkicad%2Fplayboyzinho.kicad_sch&view=schematic)
+
 ### PCB
 
 ![PCB layout of the Playboyzinho console](assets/pcb.png)
 
 The [PCB source](kicad/playboyzinho.kicad_pcb) is available in `kicad/`.
+
+[PCB layout in ECAD Forge](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fnayetdet%2Fplayboyzinho%2Fblob%2Fmain%2Fkicad%2Fplayboyzinho.kicad_pcb&view=pcb)
 
 ## Getting started
 
